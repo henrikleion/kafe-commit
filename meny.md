@@ -3,6 +3,7 @@
 ## Fika
 - Kanelbulle: 35 kr
 - Mazarin: 30 kr
+- Chokladboll: 25 kr
 
 ## Dryck
 - Bryggkaffe: 30 kr
