@@ -5,6 +5,7 @@
 - Kardemummabulle: 38 kr
 - Mazarin: 30 kr
 - Chokladboll: 25 kr
+- Semla: 45 kr
 
 ## Dryck
 - Bryggkaffe: 30 kr
