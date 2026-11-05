@@ -4,7 +4,7 @@
 - 50 g smör
 - 3 dl mjölk
 - 25 g jäst
-- 1 tsk kardemuma
+- 1 tsk kardemumma
 - 1 dl vispgrädde
 
 ## Gör så här
