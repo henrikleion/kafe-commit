@@ -10,7 +10,7 @@
 ## Dryck
 - Bryggkaffe: 30 kr
 - Cappuccino: 42 kr
-- Te: 28 kr
+- Te: 26 kr
 - Varm choklad: 40 kr
 
 ## Öppettider
