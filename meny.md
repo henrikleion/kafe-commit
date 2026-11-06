@@ -12,6 +12,7 @@
 - Cappuccino: 42 kr
 - Te: 26 kr
 - Varm choklad: 40 kr
+- Chai latte: 45 kr
 
 ## Öppettider
 Måndag–fredag: 07–18
