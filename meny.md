@@ -7,6 +7,7 @@
 - Chokladboll: 25 kr
 - Kladdkaka: 38 kr
 - Lussekatt: 32kr
+- Äppelkaka: 40 kr
 
 ## Dryck
 - Bryggkaffe: 30 kr
