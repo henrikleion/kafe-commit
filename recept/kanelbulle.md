@@ -6,6 +6,7 @@
 - 25 g jäst
 - 1 dl socker
 - 1 msk kardemumma
+- 1 krm salt
 - 14 dl vetemjöl
 
 ## Gör så här
