@@ -9,7 +9,7 @@
 
 ## Dryck
 - Bryggkaffe: 30 kr
-- Cappuccino: 42 kr
+- Cappuccino: 44 kr
 - Te: 26 kr
 - Varm choklad: 40 kr
 - Chai latte: 45 kr
