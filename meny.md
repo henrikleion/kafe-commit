@@ -5,6 +5,7 @@
 - Kardemummabulle: 38 kr
 - Mazarin: 32 kr
 - Chokladboll: 25 kr
+- Kladdkaka: 38 kr
 
 ## Dryck
 - Bryggkaffe: 30 kr
