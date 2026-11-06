@@ -3,7 +3,7 @@
 ## Fika
 - Kanelbulle: 35 kr
 - Kardemummabulle: 38 kr
-- Mazarin: 30 kr
+- Mazarin: 32 kr
 - Chokladboll: 25 kr
 
 ## Dryck
