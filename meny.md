@@ -15,6 +15,7 @@
 - Te: 26 kr
 - Varm choklad: 40 kr
 - Chai latte: 45 kr
+- Ingefärste: 30 kr
 
 ## Öppettider
 Måndag–fredag: 07–18
