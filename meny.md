@@ -4,7 +4,7 @@
 - Kanelbulle: 35 kr
 - Kardemummabulle: 38 kr
 - Mazarin: 32 kr
-- Chokladboll: 25 kr
+- Chokladboll: 28 kr
 - Kladdkaka: 38 kr
 - Lussekatt: 32kr
 - Äppelkaka: 40 kr
