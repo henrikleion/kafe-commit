@@ -1,9 +1,9 @@
 # Kafé Commit – meny
 
 ## Fika
-- Kanelbulle: 33 kr
-- Kardemummabulle: 47 kr
-- Mazarin: 34 kr
+- Kanelbulle: 30 kr
+- Kardemummabulle: 38 kr
+- Mazarin: 30 kr
 - Chokladboll: 25 kr
 - Prinsesstårta: 55 kr
 
