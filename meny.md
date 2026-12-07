@@ -3,7 +3,7 @@
 ## Fika
 - Kanelbulle: 35 kr
 - Kardemummabulle: 38 kr
-- Mazarin: 30 kr
+- Mazarin: 34 kr
 - Chokladboll: 25 kr
 - Prinsesstårta: 55 kr
 
@@ -13,5 +13,5 @@
 - Te: 28 kr
 
 ## Öppettider
-Måndag–fredag: 07–18
+Måndag–fredag: 07–17
 Lördag–söndag: 09–16
