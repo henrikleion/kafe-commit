@@ -12,3 +12,5 @@
 Värm mjölken till ljummet och smula ner jästen i den, så blir degen mjuk.
 Rör ner socker, kardemumma och smält smör och knåda sedan in mjölet till en smidig deg.
 Låt jäsa i en timme, kavla ut, fyll med kanelsmör och grädda tills bullarna är gyllene.
+
+Tips: Extra smör är alltid bra
